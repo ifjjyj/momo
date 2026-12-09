@@ -16,11 +16,6 @@ jobs:
       matrix:
         arch:
           - aarch64_cortex-a53
-          - aarch64_cortex-a72
-          - aarch64_cortex-a76
-          - aarch64_generic
-          - mips_24kc
-          - mips_mips32
           - x86_64
         branch:
           - openwrt-25.12
