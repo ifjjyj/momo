@@ -31,7 +31,7 @@ case "$DISTRIB_RELEASE" in
 esac
 
 # feed url
-repository_url="https://momomomo.pages.dev"
+repository_url="https://mosb.pages.dev"
 feed_url="$repository_url/$branch/$arch/momo"
 
 if [ -x "/bin/opkg" ]; then
