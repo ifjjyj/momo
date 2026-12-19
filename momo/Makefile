@@ -13,7 +13,7 @@ define Package/momo
   SECTION:=net
   CATEGORY:=Network
   TITLE:=Transparent Proxy with sing-box on OpenWrt.
-  URL:=https://github.com/nikkinikki-org
+  URL:=https://github.com/ifjjyj
   DEPENDS:=+ca-bundle +curl firewall4 +ip-full +kmod-inet-diag +kmod-nft-socket +kmod-nft-tproxy +kmod-tun +kmod-dummy +sing-box
 endef
 
